@@ -1,5 +1,5 @@
 context:
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
   name: bioimage-cpp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/computational-cell-analytics/bioimage-cpp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 279f1df0b2b271582793a564c38202dd23abc0b21cc8deca23c699af5443b096
+  sha256: bdc45e33720e71abf515cd4d997d2b32da1975e301ddf1c7fb03326d7945c4f2
 
 build:
   number: 0
