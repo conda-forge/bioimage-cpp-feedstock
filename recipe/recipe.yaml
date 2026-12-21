@@ -10,7 +10,7 @@ source:
   sha256: bdc45e33720e71abf515cd4d997d2b32da1975e301ddf1c7fb03326d7945c4f2
 
 build:
-  number: 0
+  number: 1
   skip:
     - match(python, "<3.10")
   script:
